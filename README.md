@@ -48,6 +48,16 @@ A full-stack Java and React application that extracts skills from resumes (PDF, 
 | **File Processing** | Apache PDFBox (PDF), Java ZIP/XML utilities (DOCX) |
 | **Storage** | In-memory Java Collections (`HashMap`, `ArrayList`, `HashSet`), local file export (`reports/`) |
 
+## Project Structure
+
+```text
+Smart-Resume-Analyzer/
+├── src/                  # Core Java backend (WebMain, Matcher, SkillExtractor, models)
+├── frontend/             # React UI components, HTML, and CSS
+├── reports/              # Exported .txt match reports (persists on disk)
+├── package.json          # Node.js / esbuild dependencies and scripts
+└── README.md             # Project documentation
+
 ## Skill Matching Formula
 
 $$\text{Match Score (\%)} = \left( \frac{\text{Matched Required Skills}}{\text{Total Required Skills}} \right) \times 100$$
