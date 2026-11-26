@@ -11,6 +11,25 @@ A full-stack Java and React application that extracts skills from resumes (PDF, 
 - The score is `matched skills ÷ recognized required skills × 100`, or `N/A` when no required skills are recognized.
 - Register and sign in to the local web workspace, then download a `.txt` report or save it to `reports/`.
 
+## Key Modules 
+
+1. **User Authentication & Workspace**
+   * Account registration, login, and session logout.
+   * Centralized web dashboard to manage resumes, jobs, and comparison history.
+2. **Multi-Format Resume Management**
+   * Extracts skills automatically from uploaded `.pdf` and `.docx` files or pasted plain text.
+   * Supports saving and reusing resumes across multiple job comparisons.
+3. **Job Criteria Management**
+   * Define target roles with job title, company name, and required technical skills.
+4. **Automated Skill Matching & Gap Analysis**
+   * Evaluates candidate skills against single jobs or ranks all saved jobs by compatibility score.
+   * Displays **Matched Skills**, **Missing Skills (Rejection/Gap Reasons)**, and overall match percentage.
+5. **History & Report Generation**
+   * Tracks comparison history with IST timestamps.
+   * Generates cumulative and individual `.txt` reports saved to the local `reports/` directory or downloaded directly.
+6. **Dual Interface Support**
+   * Includes both a responsive React web interface and a standalone Java console interface.
+
 ## Architecture
 
 | Component | Responsibility |
