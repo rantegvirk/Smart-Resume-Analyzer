@@ -57,6 +57,8 @@ Smart-Resume-Analyzer/
 ├── reports/              # Exported .txt match reports (persists on disk)
 ├── package.json          # Node.js / esbuild dependencies and scripts
 └── README.md             # Project documentation
+```
+
 
 ## Skill Matching Formula
 
